@@ -291,3 +291,34 @@ footer {
         grid-template-columns: 1fr;
     }
 }
+
+.map-popup {
+    width: 220px;
+}
+
+.map-popup h3 {
+    margin-bottom: 10px;
+}
+
+.popup-image {
+    width: 100%;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+.map-popup {
+    width: 220px;
+}
+
+.map-popup h3 {
+    margin-bottom: 10px;
+}
+
+.popup-image {
+    width: 100%;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}

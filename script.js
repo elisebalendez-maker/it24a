@@ -30,10 +30,13 @@ const locations = [
     },
 
     {
-        name: "Northern Bukidnon State College",
-        category: "Educational Institution",
-        coordinates: [8.35962, 124.86808],
-        description: "My college and place of learning."
+    
+    name: "Northern Bukidnon State College",
+    category: "Educational Institution",
+    coordinates: [8.35962, 124.86808],
+    description: "My college and place of learning.",
+    image: mapImages.nbsc
+
     },
 
     {
@@ -89,7 +92,7 @@ const locations = [
         name: "Manolo Fortich Gymnasium",
         category: "Sports Facility",
         coordinates: [8.36765, 124.86597],
-        description: "Public sports and activity venue."
+        desciption: "Public sports and activity venue."
     },
 
     {
@@ -110,13 +113,22 @@ locations.forEach(function(location) {
 
     marker.addTo(map);
 
-    marker.bindPopup(`
-        <div class="map-popup">
-            <h3>${location.name}</h3>
-            <p><strong>Category:</strong> ${location.category}</p>
-            <p>${location.description}</p>
-        </div>
-    `);
+   
+marker.bindPopup(`
+    <div class="map-popup">
+        <h3>${location.name}</h3>
+
+        ${location.image ? `
+            <img src="${location.image}"
+                 alt="${location.name}"
+                 class="popup-image">
+        ` : ""}
+
+        <p><strong>Category:</strong> ${location.category}</p>
+        <p>${location.description}</p>
+    </div>
+`);
+
 
 });
 
