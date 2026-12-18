@@ -1,0 +1,158 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elise Balendez | Personal Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+</head>
+<body>
+
+    <!-- NAVIGATION -->
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">ELISE<span>.</span></a>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HOME -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <p class="subtitle">WELCOME TO MY PORTFOLIO</p>
+            <h1>Hello, I'm <span>Elise Balendez</span></h1>
+            <h2>BSIT Student & Aspiring Web Developer</h2>
+
+            <p>
+                I am passionate about technology, programming,
+                and creating meaningful digital experiences.
+            </p>
+
+            <a href="#portfolio" class="btn">Explore My Work</a>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+        <h2 class="section-title">About <span>Me</span></h2>
+
+        <div class="about-content">
+            <div class="about-text">
+                <h3>Who Am I?</h3>
+
+                <p>
+                    I am Elise Balendez, a Bachelor of Science in
+                    Information Technology student at Northern
+                    Bukidnon State College.
+                </p>
+
+                <p>
+                    I enjoy learning about programming, web development,
+                    and technology. I also value leadership, teamwork,
+                    discipline, and continuous learning.
+                </p>
+            </div>
+        </div>
+
+        <div class="about-details">
+            <div class="detail-card">
+                <h3>Education</h3>
+                <p>Northern Bukidnon State College</p>
+                <p>BS Information Technology</p>
+            </div>
+
+            <div class="detail-card">
+                <h3>Skills</h3>
+                <p>HTML, CSS, JavaScript, Java</p>
+                <p>Problem Solving and Teamwork</p>
+            </div>
+
+            <div class="detail-card">
+                <h3>Interests</h3>
+                <p>Web Development</p>
+                <p>Programming and Technology</p>
+            </div>
+
+            <div class="detail-card">
+                <h3>Experience</h3>
+                <p>ROTC Leadership</p>
+                <p>Academic and Programming Projects</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PORTFOLIO -->
+    <section id="portfolio" class="section">
+        <h2 class="section-title">My <span>Portfolio</span></h2>
+
+        <p class="section-description">
+            A collection of my academic activities and personal projects.
+        </p>
+
+        <div class="project-container">
+
+            <div class="project-card">
+                <h3>Activity 1</h3>
+                <p>My first web development activity.</p>
+                <a href="projects/activity1.html"
+                   target="_blank" rel="noopener noreferrer">
+                    View Project →
+                </a>
+            </div>
+
+            <div class="project-card">
+                <h3>Activity 2</h3>
+                <p>My second web development activity.</p>
+                <a href="projects/activity2.html"
+                   target="_blank" rel="noopener noreferrer">
+                    View Project →
+                </a>
+            </div>
+
+            <div class="project-card">
+                <h3>PAWSOME</h3>
+                <p>Pet QR Finder web application.</p>
+                <a href="#" target="_blank"
+                   rel="noopener noreferrer">
+                    View Project →
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+        <h2 class="section-title">Find <span>Me</span></h2>
+
+        <p class="section-description">
+            Explore important places around my community.
+        </p>
+
+        <div id="map"></div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Elise Balendez | Personal Portfolio</p>
+    </footer>
+
+    <!-- LEAFLET JAVASCRIPT -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
