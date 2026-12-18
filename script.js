@@ -20,89 +20,99 @@ L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
 
 // 3. LOCATION DATA
 
+
 const locations = [
 
     {
         name: "Home Area",
         category: "Residential Area",
         coordinates: [8.3680, 124.8625],
-        description: "Approximate home-area marker. Not an exact residential address."
+        description: "Approximate home-area marker. Not an exact residential address.",
+        image: mapImages.home
     },
 
     {
-    
-    name: "Northern Bukidnon State College",
-    category: "Educational Institution",
-    coordinates: [8.35962, 124.86808],
-    description: "My college and place of learning.",
-    image: mapImages.nbsc
-
+        name: "Northern Bukidnon State College",
+        category: "Educational Institution",
+        coordinates: [8.35962, 124.86808],
+        description: "My college and place of learning.",
+        image: mapImages.nbsc
     },
 
     {
         name: "Jollibee Manolo Fortich",
         category: "Restaurant",
         coordinates: [8.3678, 124.8658],
-        description: "A popular fast-food restaurant in town."
+        description: "A popular fast-food restaurant in town.",
+        image: mapImages.jollibee
     },
 
     {
         name: "Our Lady of the Immaculate Conception Church",
         category: "Church",
         coordinates: [8.3690, 124.8655],
-        description: "A Catholic church in Manolo Fortich."
+        description: "A Catholic church in Manolo Fortich.",
+        image: mapImages.church
     },
 
     {
         name: "Manolo Fortich Police Station",
         category: "Police Station",
         coordinates: [8.36954, 124.86806],
-        description: "Local police station."
+        description: "Local police station.",
+        image: mapImages.police
     },
 
     {
         name: "Manolo Fortich Fire Station",
         category: "Fire Station",
         coordinates: [8.36935, 124.86795],
-        description: "Local Bureau of Fire Protection station."
+        description: "Local Bureau of Fire Protection station.",
+        image: mapImages.fire
     },
 
     {
         name: "Manolo Fortich Municipal Hall",
         category: "Government Office",
         coordinates: [8.37173, 124.85643],
-        description: "Municipal government center."
+        description: "Municipal government center.",
+        image: mapImages.municipalHall
     },
 
     {
         name: "Manolo Fortich Public Market",
         category: "Public Market",
         coordinates: [8.36559, 124.86474],
-        description: "Local public market."
+        description: "Local public market.",
+        image: mapImages.publicMarket
     },
 
     {
         name: "Manolo Fortich Central Station",
         category: "Transportation",
         coordinates: [8.36628, 124.86506],
-        description: "Public transportation terminal."
+        description: "Public transportation terminal.",
+        image: mapImages.centralStation
     },
 
     {
         name: "Manolo Fortich Gymnasium",
         category: "Sports Facility",
         coordinates: [8.36765, 124.86597],
-        desciption: "Public sports and activity venue."
+        description: "Public sports and activity venue.",
+        image: mapImages.gymnasium
     },
 
     {
         name: "Manolo Fortich Centennial Plaza",
         category: "Public Park",
         coordinates: [8.3680, 124.8650],
-        description: "A public gathering and recreational area."
+        description: "A public gathering and recreational area.",
+        image: mapImages.centennialPlaza
     }
 
 ];
+
 
 
 // 4. CREATE LOCATION MARKERS
